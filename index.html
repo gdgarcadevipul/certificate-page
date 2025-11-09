@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Certificate</title>
+  <style>
+    /* Reset default margins */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Center button styling */
+    .certificate-button {
+      background-color: #007bff; /* Blue color */
+      color: white;
+      font-size: 20px;
+      padding: 16px 32px;
+      border: none;
+      border-radius: 50px; /* Rounded shape */
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    /* Hover effect */
+    .certificate-button:hover {
+      background-color: #0056b3;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Button that opens the PDF -->
+  <button class="certificate-button" onclick="openCertificate()">Course Certificate</button>
+
+  <script>
+    function openCertificate() {
+      // Replace "certificate.pdf" with your actual file name
+      window.open('certificate.pdf', '_blank');
+    }
+  </script>
+
+</body>
+</html>
